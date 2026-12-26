@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#7b241c">
+<title>Shree Ganesh Mandir &amp; Trust | Sankashti Seva</title>
+<style>
+:root{--maroon:#7b241c;--gold:#e6b85c;--cream:#fff8e9;--ink:#2b2017}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+.hero{background:linear-gradient(135deg,#5c1715,#922f20 65%,#b65b28);color:#fff;text-align:center;padding:48px 18px 58px;position:relative;overflow:hidden}.hero:before{content:"ॐ";position:absolute;font-size:240px;opacity:.07;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}.tag{display:inline-block;border:1px solid #f3d79a;border-radius:999px;padding:6px 14px;color:#ffe5a7;font-size:13px;letter-spacing:.08em}h1{font-family:Georgia,serif;font-size:clamp(32px,6vw,56px);line-height:1.1;margin:20px 0 12px}.hero p{margin:0 auto;max-width:650px;color:#ffefcf}.wrap{max-width:900px;margin:-28px auto 40px;padding:0 16px;position:relative}.card{background:#fff;border:1px solid #f0dfc3;border-radius:20px;padding:24px;box-shadow:0 12px 34px #5a241515;margin-bottom:20px}h2{font-family:Georgia,serif;color:var(--maroon);font-size:26px;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.tile{background:#fff7e7;border:1px solid #f0d9ad;border-radius:14px;padding:16px}.tile strong{display:block;color:var(--maroon);font-size:18px;margin-bottom:5px}.steps{display:grid;gap:16px}.step{border:1px solid #f0dfc3;border-radius:14px;padding:18px}.step h3{margin:0 0 12px;color:var(--maroon);font-size:18px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{display:block;font-weight:650;font-size:14px;margin-bottom:5px}input,select,textarea{width:100%;padding:12px;border:1px solid #d9c8ad;border-radius:9px;font:inherit;background:#fff}input:focus,select:focus,textarea:focus{outline:2px solid #e6b85c;border-color:var(--maroon)}.full{grid-column:1/-1}.choice{display:flex;align-items:flex-start;gap:9px;margin:8px 0;font-weight:500}.choice input{width:auto;margin-top:5px}.amount{font-size:25px;font-weight:800;color:var(--maroon)}.hint{font-size:13px;color:#756453}.btn{display:inline-block;background:var(--maroon);color:white;text-decoration:none;padding:13px 22px;border:0;border-radius:999px;font-weight:700;cursor:pointer;font:inherit}.btn:hover{background:#571713}.btn:disabled{opacity:.65;cursor:wait}.notice{border-left:4px solid var(--gold);background:#fff8e8;padding:13px 16px;border-radius:8px}.hidden{display:none!important}.receipt{max-width:720px;margin:24px auto;border:2px solid #e6b85c;border-radius:20px;padding:26px;background:linear-gradient(180deg,#fffdf7,#fff7e7);box-shadow:0 12px 34px #5a241515}.receipt-head{text-align:center;border-bottom:1px dashed #c99b4a;padding-bottom:16px;margin-bottom:16px}.receipt-head .om{font-size:34px;color:#a66b19}.receipt-title{font:bold 28px Georgia,serif;color:var(--maroon);margin:4px 0}.receipt-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #f0dfc3}.receipt-row span:first-child{color:#756453}.receipt-row strong{text-align:right;overflow-wrap:anywhere}.receipt-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px}.committee-note{font-size:13px;color:#756453;text-align:center;margin-top:12px}@media print{ @page{size:A4;margin:16mm} body{background:#fff!important;color:#2b2017!important} .hero,footer,.no-print{display:none!important} main.wrap{display:block!important;max-width:100%!important;margin:0!important;padding:0!important} main.wrap>*:not(#receiptSection){display:none!important} #receiptSection{display:block!important;visibility:visible!important;position:static!important;margin:0 auto!important;max-width:100%!important;box-shadow:none!important;border:2px solid #c99b4a!important;background:#fffdf7!important;break-inside:avoid} #receiptSection *{visibility:visible!important} .receipt-row{break-inside:avoid} }footer{text-align:center;padding:20px;color:#756453}
+@media(max-width:600px){.hero{padding:40px 16px 52px}.card{padding:18px}.fields{grid-template-columns:1fr}.full{grid-column:auto}}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+<header class="hero"><span class="tag">SHREE GANESH MANDIR &amp; TRUST</span><h1>Sankashti Seva</h1><p>Join us in devotion and service. Your contribution helps support the sacred celebrations and community prasada.</p></header>
+<main class="wrap">
+<section class="card"><h2>Seva &amp; Participation</h2><div class="grid"><div class="tile"><strong>Abhisheka</strong>Offer your prayers through the sacred abhisheka seva.<br><b>₹250</b></div><div class="tile"><strong>Annaprasada</strong>Contribute toward annaprasada and community service.<br><b>₹500</b></div><div class="tile"><strong>Both Sevas</strong>Choose to participate in both sevas.<br><b>₹750</b></div><div class="tile"><strong>Custom Seva</strong>Enter your seva name and preferred contribution amount.</div></div></section>
+<section class="card"><h2>Seva Registration</h2><p>Complete all sections below in one go. You do not need to open a separate form page.</p>
+<form id="registrationForm">
+<div class="steps">
+<section class="step"><h3>1. Personal Details</h3><div class="fields"><div><label for="name">Full Name *</label><input id="name" name="name" required autocomplete="name" placeholder="Enter your name"></div><div><label for="mobile">Mobile Number *</label><input id="mobile" name="mobile" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"></div></div></section>
+<section class="step"><h3>2. Select Seva</h3><label for="seva">Choose your seva *</label><select id="seva" name="seva" required><option value="">Select seva</option><option value="Abhisheka" data-amount="250">Abhisheka – ₹250</option><option value="Annaprasada" data-amount="500">Annaprasada – ₹500</option><option value="Both Sevas" data-amount="750">Both Sevas – ₹750</option><option value="Custom Seva" data-amount="custom">Custom Seva / Contribution</option></select>
+<div id="customFields" class="fields hidden" style="margin-top:12px"><div><label for="customName">Custom Seva Name *</label><input id="customName" name="customName" placeholder="Enter seva name"></div><div><label for="customAmount">Contribution Amount (₹) *</label><input id="customAmount" name="customAmount" type="number" min="1" step="1" placeholder="Enter amount"></div></div></section>
+<section class="step"><h3>3. Payment Amount</h3><div class="amount" id="amountDisplay">₹0</div><div class="hint">The amount updates automatically based on your seva selection.</div></section>
+<section class="step"><h3>4. Payment Method</h3><label class="choice"><input type="radio" name="paymentMethod" value="Online" required> Online payment (PhonePe / Google Pay / other UPI app)</label><label class="choice"><input type="radio" name="paymentMethod" value="Cash" required> Cash (pay at the temple)</label><div id="onlineFields" class="hidden" style="margin-top:12px"><p>Tap below to open a UPI payment app with the seva amount filled in.</p><a id="payNow" class="btn" href="#">Pay Now</a><p class="hint">After completing payment in PhonePe, Google Pay or another available UPI app, return to this same page and submit your registration. The temple committee will verify the payment separately.</p></div><div id="cashNote" class="notice hidden" style="margin-top:12px">You selected cash. Please pay the temple committee directly. No online transaction ID is needed.</div></section>
+<section class="step"><h3>5. Final Submission</h3><p class="hint">Check your details before submitting. Your registration includes your personal details, seva choice, amount and payment method.</p><button id="submitBtn" class="btn" type="submit">Submit Registration</button><p id="formMessage" class="hint" role="status" aria-live="polite"></p></section>
+</div></form></section>
+<div class="notice"><strong>Note:</strong> Online payments will remain pending until verified by the temple committee. Please keep your payment confirmation for reference.</div>
+<section id="receiptSection" class="receipt hidden" aria-live="polite">
+<div class="receipt-head"><div class="om">ॐ</div><div><strong>SHREE GANESH MANDIR &amp; TRUST</strong></div><div class="receipt-title">Seva Registration Receipt</div><div class="hint">Thank you for your seva and contribution 🙏</div></div>
+<div class="receipt-row"><span>Registration ID</span><strong id="rId"></strong></div>
+<div class="receipt-row"><span>Devotee Name</span><strong id="rName"></strong></div>
+<div class="receipt-row"><span>Phone Number</span><strong id="rMobile"></strong></div>
+<div class="receipt-row"><span>Seva Obtained</span><strong id="rSeva"></strong></div>
+<div class="receipt-row"><span>Contribution Amount</span><strong id="rAmount"></strong></div>
+<div class="receipt-row"><span>Payment Method</span><strong id="rMethod"></strong></div>
+<div class="receipt-row"><span>Payment Status</span><strong id="rStatus"></strong></div>
+<p class="committee-note">Online payments are subject to verification by the temple committee. Please retain this receipt for reference.</p>
+<div class="receipt-actions no-print"><button class="btn" type="button" id="downloadReceipt">Download Receipt (PDF)</button></div>
+</section>
+</main><footer>Shree Ganesh Mandir &amp; Trust · Sankashti Seva<br><strong>Contact:</strong> <a href="tel:9448570276">9448570276</a></footer>
+<script>
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwU_zYFTl6F9Bsv9uxr3IhKmXODVAWqhOdFpA2kuuiE5nKCG_BiS7sZHxOS-uk37eJuSA/exec';
+const UPI_ID = '9448570276@ybl';
+const PAYEE_NAME = 'PRAVEEN RAGHAVENDRA HEROORKAR';
+const LAST_SUBMISSION_KEY = 'sgmt_last_seva_submission';
+
+const payNow = document.getElementById('payNow');
+const seva = document.getElementById('seva');
+const customFields = document.getElementById('customFields');
+const customName = document.getElementById('customName');
+const customAmount = document.getElementById('customAmount');
+const amountDisplay = document.getElementById('amountDisplay');
+const onlineFields = document.getElementById('onlineFields');
+const cashNote = document.getElementById('cashNote');
+const form = document.getElementById('registrationForm');
+const submitBtn = document.getElementById('submitBtn');
+const message = document.getElementById('formMessage');
+
+let isSubmitting = false;
+let lastSubmission = loadLastSubmission();
+
+function loadLastSubmission() {
+  try {
+    const raw = sessionStorage.getItem(LAST_SUBMISSION_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+function saveLastSubmission(entry) {
+  lastSubmission = entry;
+  try {
+    sessionStorage.setItem(LAST_SUBMISSION_KEY, JSON.stringify(entry));
+  } catch (_) {}
+}
+
+function buildUpiUrl(amount, sevaName) {
+  const parts = [
+    'pa=' + UPI_ID,
+    'pn=' + encodeURIComponent(PAYEE_NAME)
+  ];
+  if (amount > 0) {
+    parts.push('am=' + amount.toFixed(2));
+  }
+  parts.push('cu=INR');
+  parts.push('tn=' + encodeURIComponent('Shree Ganesh Mandir - ' + sevaName));
+  return 'upi://pay?' + parts.join('&');
+}
+
+function updateAmount() {
+  const opt = seva.options[seva.selectedIndex];
+  const custom = seva.value === 'Custom Seva';
+  customFields.classList.toggle('hidden', !custom);
+  customName.required = custom;
+  customAmount.required = custom;
+  const amount = custom ? Number(customAmount.value || 0) : Number(opt?.dataset.amount || 0);
+  amountDisplay.textContent = '₹' + amount.toLocaleString('en-IN');
+  const sevaName = custom ? (customName.value.trim() || 'Custom Seva') : (seva.value || 'Sankashti Seva');
+  payNow.href = buildUpiUrl(amount, sevaName);
+  payNow.setAttribute('aria-label', 'Pay ₹' + amount + ' using a UPI app');
+}
+
+function showReceipt(data) {
+  document.getElementById('rId').textContent = data.registrationId;
+  document.getElementById('rName').textContent = data.name;
+  document.getElementById('rMobile').textContent = data.phone;
+  document.getElementById('rSeva').textContent = data.seva;
+  document.getElementById('rAmount').textContent = '₹' + data.amount.toLocaleString('en-IN');
+  document.getElementById('rMethod').textContent = data.paymentMethod;
+  document.getElementById('rStatus').textContent = data.paymentStatus;
+  const receipt = document.getElementById('receiptSection');
+  receipt.classList.remove('hidden');
+  receipt.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+seva.addEventListener('change', updateAmount);
+customAmount.addEventListener('input', updateAmount);
+customName.addEventListener('input', updateAmount);
+
+payNow.addEventListener('click', e => {
+  const custom = seva.value === 'Custom Seva';
+  const amount = custom ? Number(customAmount.value || 0) : Number(seva.options[seva.selectedIndex]?.dataset.amount || 0);
+  if (!seva.value || amount <= 0) {
+    e.preventDefault();
+    alert('Please select a seva and enter a valid amount before paying.');
+    seva.focus();
+  }
+});
+
+document.querySelectorAll('input[name="paymentMethod"]').forEach(r =>
+  r.addEventListener('change', () => {
+    const online = r.value === 'Online' && r.checked;
+    onlineFields.classList.toggle('hidden', !online);
+    cashNote.classList.toggle('hidden', r.value !== 'Cash' || !r.checked);
+  })
+);
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  if (isSubmitting) {
+    return;
+  }
+  if (!form.checkValidity()) {
+    form.reportValidity();
+    return;
+  }
+  const method = document.querySelector('input[name="paymentMethod"]:checked')?.value;
+  if (!method) {
+    message.style.color = '#922f20';
+    message.textContent = 'Please select a payment method before submitting.';
+    return;
+  }
+  if (seva.value === 'Custom Seva' && Number(customAmount.value) < 1) {
+    customAmount.setCustomValidity('Enter an amount greater than zero.');
+    customAmount.reportValidity();
+    return;
+  }
+  customAmount.setCustomValidity('');
+
+  const name = document.getElementById('name').value.trim();
+  const phone = document.getElementById('mobile').value.trim();
+  if (!name) {
+    document.getElementById('name').focus();
+    message.style.color = '#922f20';
+    message.textContent = 'Please enter your full name.';
+    return;
+  }
+  const amount = seva.value === 'Custom Seva'
+    ? Number(customAmount.value)
+    : Number(seva.options[seva.selectedIndex].dataset.amount || 0);
+  const selectedSeva = seva.value === 'Custom Seva' ? customName.value.trim() : seva.value;
+  if (!selectedSeva || amount <= 0) {
+    message.style.color = '#922f20';
+    message.textContent = 'Please select a valid seva and contribution amount.';
+    return;
+  }
+
+  const paymentStatus = method === 'Cash' ? 'Awaiting collection' : 'Pending committee verification';
+  const signature = JSON.stringify([
+    name.toLowerCase(),
+    phone,
+    selectedSeva.toLowerCase(),
+    amount,
+    method,
+    paymentStatus
+  ]);
+
+  if (lastSubmission && lastSubmission.signature === signature) {
+    if (lastSubmission.state === 'confirmed' || lastSubmission.state === 'sent') {
+      showReceipt(lastSubmission.data);
+      message.style.color = '#2e6b3e';
+      message.textContent = 'This exact registration was already submitted (ID: ' + lastSubmission.data.registrationId + '). No duplicate entry was sent.';
+      return;
+    }
+    const retry = confirm('A submission with these exact details was already attempted (ID: ' + lastSubmission.data.registrationId + '). Please check the Google Sheet first to avoid a duplicate. Send it again anyway?');
+    if (!retry) {
+      showReceipt(lastSubmission.data);
+      return;
+    }
+  }
+
+  const registrationId = 'SGMT-' + Date.now().toString().slice(-8);
+  const payload = {
+    name,
+    phone,
+    seva: selectedSeva,
+    amount,
+    paymentMethod: method,
+    paymentStatus,
+    registrationId
+  };
+
+  isSubmitting = true;
+  const originalBtnText = submitBtn.textContent;
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Saving Registration…';
+  message.style.color = '#756453';
+  message.textContent = 'Saving your registration to the temple sheet, please wait…';
+
+  try {
+    const response = await fetch(APPS_SCRIPT_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload),
+      redirect: 'follow'
+    });
+
+    const responseText = await response.text();
+    const trimmedResponse = responseText.trim();
+    const lowerResponse = trimmedResponse.toLowerCase();
+
+    if (!response.ok) {
+      throw new Error('Server returned HTTP ' + response.status);
+    }
+
+    if (
+      lowerResponse.startsWith('<!doctype html') ||
+      lowerResponse.startsWith('<html') ||
+      lowerResponse.includes('accounts.google.com')
+    ) {
+      throw new Error('Apps Script returned a web/sign-in page instead of a confirmation. Check that Web App access is set to "Anyone".');
+    }
+
+    let serverData = null;
+    try {
+      serverData = JSON.parse(trimmedResponse);
+    } catch (_) {}
+
+    if (
+      serverData &&
+      (serverData.success === false ||
+        serverData.status === 'error' ||
+        serverData.result === 'error' ||
+        serverData.error)
+    ) {
+      throw new Error(serverData.message || serverData.error || 'Apps Script reported an error.');
+    }
+
+    const finalRegId = (serverData && (serverData.registrationId || serverData.id)) || registrationId;
+    const receiptData = {
+      registrationId: finalRegId,
+      name,
+      phone,
+      seva: selectedSeva,
+      amount,
+      paymentMethod: method,
+      paymentStatus
+    };
+
+    const explicitlyConfirmed = Boolean(
+      serverData &&
+        (serverData.success === true ||
+          serverData.status === 'success' ||
+          serverData.result === 'success' ||
+          serverData.ok === true)
+    );
+
+    saveLastSubmission({
+      signature,
+      state: explicitlyConfirmed ? 'confirmed' : 'sent',
+      data: receiptData
+    });
+
+    showReceipt(receiptData);
+    message.style.color = '#2e6b3e';
+    message.textContent = explicitlyConfirmed
+      ? 'Registration submitted and confirmation received from Google Sheets. Your receipt is ready below.'
+      : 'Registration request sent and receipt generated below. Please verify the new row in the temple Google Sheet.';
+  } catch (err) {
+    console.error('Google Sheet save error:', err);
+    const receiptData = {
+      registrationId,
+      name,
+      phone,
+      seva: selectedSeva,
+      amount,
+      paymentMethod: method,
+      paymentStatus
+    };
+    saveLastSubmission({
+      signature,
+      state: 'uncertain',
+      data: receiptData
+    });
+    showReceipt(receiptData);
+    message.style.color = '#922f20';
+    message.textContent = 'Could not confirm saving to Google Sheets (' + (err.message || 'network or CORS error') + '). Your receipt is shown below—please check the sheet before submitting again or contact the temple committee (9448570276).';
+  } finally {
+    isSubmitting = false;
+    submitBtn.disabled = false;
+    submitBtn.textContent = originalBtnText;
+  }
+});
+
+document.getElementById('downloadReceipt').addEventListener('click', async () => {
+  const btn = document.getElementById('downloadReceipt');
+  const original = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = 'Preparing PDF…';
+  try {
+    if (!window.jspdf?.jsPDF) {
+      throw new Error('PDF library could not load. Please check your internet connection and try again.');
+    }
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF({ unit: 'mm', format: 'a4' });
+    const pageW = doc.internal.pageSize.getWidth();
+    doc.setFillColor(255, 248, 231);
+    doc.roundedRect(20, 18, pageW - 40, 150, 5, 5, 'F');
+    doc.setDrawColor(190, 145, 62);
+    doc.setLineWidth(0.8);
+    doc.roundedRect(20, 18, pageW - 40, 150, 5, 5, 'S');
+    doc.setTextColor(123, 37, 28);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(17);
+    doc.text('SHREE GANESH MANDIR & TRUST', pageW / 2, 34, { align: 'center' });
+    doc.setFontSize(19);
+    doc.text('Seva Registration Receipt', pageW / 2, 45, { align: 'center' });
+    doc.setTextColor(90, 70, 50);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(10);
+    doc.text('Thank you for your seva and contribution', pageW / 2, 52, { align: 'center' });
+    const rows = [
+      ['Registration ID', document.getElementById('rId').textContent],
+      ['Devotee Name', document.getElementById('rName').textContent],
+      ['Phone Number', document.getElementById('rMobile').textContent],
+      ['Seva Obtained', document.getElementById('rSeva').textContent],
+      ['Contribution Amount', document.getElementById('rAmount').textContent.replace(/₹/g, 'Rs. ')],
+      ['Payment Method', document.getElementById('rMethod').textContent],
+      ['Payment Status', document.getElementById('rStatus').textContent]
+    ];
+    let y = 68;
+    doc.setFontSize(11);
+    rows.forEach(([label, value]) => {
+      doc.setDrawColor(226, 210, 178);
+      doc.line(30, y + 4, pageW - 30, y + 4);
+      doc.setFont('helvetica', 'normal');
+      doc.setTextColor(105, 88, 68);
+      doc.text(label, 31, y);
+      doc.setFont('helvetica', 'bold');
+      doc.setTextColor(45, 35, 28);
+      const lines = doc.splitTextToSize(value || '-', 75);
+      doc.text(lines, pageW - 31, y, { align: 'right' });
+      y += Math.max(11, lines.length * 5 + 4);
+    });
+    doc.setFont('helvetica', 'italic');
+    doc.setFontSize(9);
+    doc.setTextColor(105, 88, 68);
+    doc.text('Online payments remain pending until verified by the temple committee.', pageW / 2, y + 8, { align: 'center' });
+    doc.save((document.getElementById('rId').textContent || 'seva-receipt') + '.pdf');
+  } catch (err) {
+    alert(err.message || 'Unable to create PDF. Please try again.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = original;
+  }
+});
+
+updateAmount();
+</script>
+</body>
+</html>
